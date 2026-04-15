@@ -1,0 +1,40 @@
+# Environment variables (contains API keys)
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+backend/consolidation_backups/
+
+# Hypothesis test cache
+backend/.hypothesis/
+
+# Pytest cache
+backend/.pytest_cache/
+.pytest_cache/
+
+# Node
+frontend/node_modules/
+frontend/build/
+
+# Backup files
+*.consolidation_backup
+
+# OS
+.DS_Store
+Thumbs.db

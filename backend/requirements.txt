@@ -1,0 +1,16 @@
+Flask
+Flask-SQLAlchemy
+Flask-Login
+Flask-Cors
+Flask-SocketIO
+python-dotenv
+langchain
+transformers
+torch
+scikit-learn
+numpy
+pandas
+python-socketio
+python-engineio
+requests
+google-generativeai

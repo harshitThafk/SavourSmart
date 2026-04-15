@@ -1,0 +1,41 @@
+name,ingredients,diet,price,course,region,flavor_profile,calories,protein,carbs,fat
+Paneer Tikka,"Paneer,Yogurt,Spices,Capsicum,Onion",vegetarian,280.00,starter,North,spicy,250,15,10,15
+Amritsari Fish Fry,"Fish,Gram Flour,Spices,Carom Seeds",non-vegetarian,400.00,starter,Punjab,savory,350,25,20,20
+Hara Bhara Kebab,"Spinach,Potatoes,Peas,Spices",vegetarian,220.00,starter,North,savory,180,8,25,8
+Chicken Malai Tikka,"Chicken,Cream,Cashew Paste,Spices",non-vegetarian,380.00,starter,Mughlai,mild,320,20,15,22
+Dahi Bhalla,"Lentil Fritters,Yogurt,Tamarind Chutney,Mint Chutney",vegetarian,150.00,starter,North,tangy,120,6,18,4
+Samosa Plate,"Potatoes,Peas,Spices,Flour",vegetarian,80.00,starter,India,savory,150,4,20,7
+Tandoori Gobi,"Cauliflower,Yogurt,Tandoori Masala",vegetarian,250.00,starter,Punjab,smoky,200,10,15,12
+Seekh Kebab,"Minced Mutton,Spices,Onion,Herbs",non-vegetarian,420.00,starter,Mughlai,spicy,280,22,8,18
+Butter Chicken,"Chicken,Tomato,Butter,Cream,Spices",non-vegetarian,450.00,main course,Punjab,rich,450,30,15,30
+Dal Makhani,"Black Lentils,Kidney Beans,Butter,Cream",vegetarian,220.00,main course,Punjab,savory,300,15,35,12
+Chole Bhature,"Chickpeas,Flour,Spices,Onion,Tomato",vegetarian,180.00,main course,Punjab,spicy,400,15,50,15
+Malai Kofta,"Paneer,Potatoes,Cream,Tomato,Cashews",vegetarian,320.00,main course,North,rich,350,12,25,20
+Mutton Rogan Josh,"Mutton,Yogurt,Spices,Onion",non-vegetarian,550.00,main course,Kashmir,spicy,500,35,10,35
+Shahi Paneer,"Paneer,Cream,Cashew Paste,Tomato Gravy",vegetarian,350.00,main course,Mughlai,rich,380,18,20,25
+Kadai Chicken,"Chicken,Bell Peppers,Onion,Kadai Masala",non-vegetarian,430.00,main course,North,spicy,420,28,15,28
+Palak Paneer,"Spinach,Paneer,Spices,Garlic",vegetarian,290.00,main course,Punjab,savory,280,16,15,18
+Sarson da Saag,"Mustard Greens,Spinach,Ginger,Garlic",vegetarian,250.00,main course,Punjab,savory,200,8,20,12
+Baingan Bharta,"Eggplant,Onion,Tomato,Spices",vegetarian,200.00,main course,Punjab,smoky,180,6,25,10
+Chicken Biryani,"Basmati Rice,Chicken,Spices,Yogurt,Saffron",non-vegetarian,480.00,rice,India,spicy,550,30,60,25
+Vegetable Biryani,"Basmati Rice,Mixed Vegetables,Spices,Yogurt",vegetarian,260.00,rice,India,spicy,350,12,65,8
+Jeera Rice,"Basmati Rice,Cumin Seeds,Ghee",vegetarian,150.00,rice,North,savory,200,5,40,5
+Steamed Rice,"Basmati Rice",vegetarian,120.00,rice,India,plain,130,3,28,1
+Garlic Naan,"Flour,Yogurt,Garlic,Butter",vegetarian,60.00,bread,North,savory,150,5,25,6
+Butter Naan,"Flour,Yogurt,Butter",vegetarian,50.00,bread,North,savory,140,4,22,6
+Tandoori Roti,"Whole Wheat Flour",vegetarian,30.00,bread,Punjab,plain,100,4,20,2
+Makki di Roti,"Cornmeal Flour",vegetarian,40.00,bread,Punjab,savory,120,3,25,3
+Lachha Paratha,"Whole Wheat Flour,Ghee",vegetarian,70.00,bread,North,savory,180,6,30,7
+Green Salad,"Cucumber,Tomato,Onion,Lemon",vegetarian,90.00,sides,India,fresh,50,2,10,1
+Boondi Raita,"Yogurt,Gram Flour Pearls,Spices",vegetarian,110.00,sides,India,cooling,150,6,15,8
+Papadum,"Lentil Flour",vegetarian,40.00,sides,India,crispy,80,3,15,2
+Gulab Jamun,"Milk Solids,Sugar Syrup,Cardamom",vegetarian,120.00,dessert,India,sweet,200,4,30,8
+Gajar ka Halwa,"Carrots,Milk,Sugar,Ghee,Nuts",vegetarian,150.00,dessert,Punjab,rich,250,5,35,12
+Ras Malai,"Paneer Dumplings,Sweetened Milk,Saffron,Pistachios",vegetarian,160.00,dessert,India,sweet,180,6,25,7
+Kulfi,"Condensed Milk,Nuts,Saffron",vegetarian,130.00,dessert,India,creamy,220,6,20,12
+Mango Lassi,"Yogurt,Mango Pulp,Sugar,Cardamom",vegetarian,140.00,beverages,Punjab,sweet,180,4,25,6
+Sweet Lassi,"Yogurt,Sugar,Rose Water",vegetarian,120.00,beverages,Punjab,sweet,160,4,20,6
+Salted Lassi,"Yogurt,Salt,Cumin",vegetarian,120.00,beverages,Punjab,savory,140,4,15,6
+Masala Chai,"Tea Leaves,Milk,Sugar,Spices",vegetarian,50.00,beverages,India,spicy,80,2,12,3
+Fresh Lime Soda,"Lime Juice,Soda,Sugar/Salt",vegetarian,80.00,beverages,India,tangy,90,1,20,0
+Soft Drink,"Carbonated Water",vegetarian,60.00,beverages,Global,sweet,100,0,25,0
